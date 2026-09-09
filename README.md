@@ -8,19 +8,14 @@
 
 <br>
 
-## 🧑‍💻 Sobre mí
+## Sobre mí
 
 - Terminando mi **Perito en Informática** en el Centro Educativo Técnico Laboral **Kinal**
 - Meta a futuro: continuar hacia la **Ingeniería en Sistemas**
-- Me apasiona construir software completo: desde el backend hasta la interfaz
-- Lidero equipos de trabajo bajo metodologías ágiles (**SCRUM**)
-- Formación complementaria en **Cisco IT Essentials** y **Power BI**
 - Fuera del código: deporte, música y motores — especialmente las motocicletas
-- Contáctame: **bbenitez-2021497@kinal.edu.gt**
+- Contacto: **bbenitez-2021497@kinal.edu.gt**
 
 <br>
-
-## 🛠️ Tech Stack
 
 **Frontend**
 
@@ -50,7 +45,7 @@
 
 <br>
 
-## 🗂️ Proyectos destacados
+## Proyectos destacados
 
 | Proyecto | Descripción |
 |---|---|
